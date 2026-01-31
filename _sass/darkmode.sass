@@ -1,0 +1,91 @@
+// Theme toggle button
+.theme-toggle
+  background: none
+  border: none
+  cursor: pointer
+  font-size: 18px
+  padding: 4px 8px
+  color: #202020
+  transition: color 0.3s ease
+
+.theme-toggle__icon--dark
+  display: none
+
+// Dark mode overrides
+body.dark-mode
+  background-color: #1a1a2e
+  color: #e0e0e0
+
+  .theme-toggle
+    color: #e0e0e0
+  .theme-toggle__icon--light
+    display: none
+  .theme-toggle__icon--dark
+    display: inline
+
+  // Header & nav
+  .header
+    .col-md-1 a
+      color: #e0e0e0
+    svg g
+      fill: #e0e0e0
+    .hero
+      .description, .long_description
+        color: #c0c0c0
+      .btn-container .download-btn
+        background-color: #3ddcaa
+        color: #1a1a2e
+
+  // About section
+  .about_section
+    .features_container .feature_holder .feature
+      background-color: #2a2a3e
+    .info-text p, .info-text
+      color: #e0e0e0
+
+  // Download section
+  .download-section
+    background-color: #2a3a5e
+    .des-download .download-btn
+      background-color: #e0e0e0
+      color: #1a1a2e
+
+  // Update log
+  .update-log
+    .table-container, .table
+      color: #e0e0e0
+    .suggestion-link span a, .suggestion-link a
+      color: #e0e0e0
+
+  // Feedback
+  .feedback-section
+    .feedback-header h1, .feedback-header h4
+      color: #e0e0e0
+    .feedback-form-container .feedback-form
+      label
+        color: #e0e0e0
+      input, textarea
+        background-color: #2a2a3e
+        border-color: #555
+        color: #e0e0e0
+      button
+        background-color: #3ddcaa
+        color: #1a1a2e
+
+  // Footer
+  .footer-section
+    background-color: #0d0d1a
+
+  // Alert
+  .alert-section
+    background-color: #3a3a00
+    color: #e0e0e0
+    span a
+      color: #e0e0e0
+
+  // All updates page
+  .allupdates
+    .table
+      color: #e0e0e0
+    .description-allupdates
+      color: #e0e0e0
