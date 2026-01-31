@@ -2,42 +2,38 @@
 
 ---
 
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mathison - a self learning and evolving solution to all your image sorting needs.">
   <title>Mathison</title>
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="">
-  <meta http-equiv="content-type" content="text/html;charset=UTF-8">
 
-<!--    imports  -->
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+    integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css">
   <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/michalsnik/aos/2.0.4/dist/aos.css" />
+
+  <!-- Scripts -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-  <!-- Latest compiled and minified CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
-integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
-
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
   <script src="js/functions.js"></script>
-  <script src="https://cdn.rawgit.com/michalsnik/aos/2.0.4/dist/aos.js"></script>
+</head>
 
-
-
-
-<body style="margin: 0; background-color: #ffffff; color: #262932;
-overflow-x: hidden">
+<body>
   {% include alert.html %}
 
-<div class="container">
-  {% include main.html %}
-  {% include about.html %}
-</div>
+  <div class="container">
+    {% include main.html %}
+    {% include about.html %}
+  </div>
   {% include download.html %}
-<div class="container">
-  {% include updatelog.html %}
-  {% include feedback.html %}
-</div>
+  <div class="container">
+    {% include updatelog.html %}
+    {% include feedback.html %}
+  </div>
   {% include footer.html %}
 </body>
-
-
 </html>
